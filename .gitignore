@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Generated outputs
+out/
+.env
+
+# OS files
+.DS_Store
+
+
